@@ -6,6 +6,6 @@ GeoCoding is a software that aim to find the coordinates of an address and show 
 
 The software uses Google GeoCode API to search the coordinates of the given address. Once the coordinates are found, the weather informations are retrieved from OpenWeatherMap.
 
-The sofware is still in a beta version, the informations about it will be updated in the near future.
-
+## Why is the description so short?
+Because the sofware is still in a beta version, the informations about it will be updated in the near future.
 
